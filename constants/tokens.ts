@@ -3,6 +3,13 @@ import type { AlphaTokenInfo } from '@/types'
 const tokens: AlphaTokenInfo[] = [
   {
     chainId: '56',
+    contractAddress: '0x9b0189b80c7041c98ce354531e039b8f0fa7258d',
+    name: `Saturn`,
+    symbol: 'STRN',
+    decimals: 18,
+  },
+  {
+    chainId: '56',
     contractAddress: '0xe5e5e1d77125fc910d8f39cdd55b7a24ec69ce34',
     name: `ShareX`,
     symbol: 'SHARE',
